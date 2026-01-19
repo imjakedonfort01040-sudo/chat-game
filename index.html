@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Game – Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="center">
+
+  <div class="login-box">
+    <h1>💬 Chatify</h1>
+    <input id="name" placeholder="Enter your name">
+    <button onclick="go()">LOGIN</button>
+  </div>
+
+  <script>
+    function go() {
+      const name = document.getElementById("name").value.trim();
+      if(!name) return;
+      localStorage.setItem("playerName", name);
+      window.location.href = "chat.html";
+    }
+  </script>
+</body>
+</html>
